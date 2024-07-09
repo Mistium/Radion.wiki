@@ -25,6 +25,3 @@
 ## Possible Features for later:
 
 1. Networking (primarily websockets)
-
-2. 
-
